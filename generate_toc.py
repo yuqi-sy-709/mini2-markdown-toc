@@ -1,8 +1,12 @@
 import os
+import sys
 from pathlib import Path
 
 def main():
-    ROOT=Path(__file__).parent
+    if len(sys.argv)>1:
+        ROOT=Path(sys.argv[1])
+    else:
+        ROOT=Path(__file__).parent
     entries=[]
     for dirpath, dirnames, filenames in os.walk(ROOT):
         dirnames[:]=[d for d in dirnames if not d.startswith(".")]
