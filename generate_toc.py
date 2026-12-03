@@ -5,6 +5,12 @@ from pathlib import Path
 def main():
     if len(sys.argv)>1:
         ROOT=Path(sys.argv[1])
+        if not ROOT.exists():
+            print(f"目录不存在: {ROOT}")
+            return
+        if not ROOT.is_dir():
+            print(f"不是目录: {ROOT}")
+            return
     else:
         ROOT=Path(__file__).parent
     entries=[]
