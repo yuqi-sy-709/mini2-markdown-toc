@@ -37,12 +37,23 @@ cd mini2-markdown-toc
 python generate_toc.py
 ```
 
+## 运行截图
+
+正常场景（扫描项目目录，抓到 12 条标题）：
+
+![正常运行](assets/run-normal.png)
+
+边界场景（扫描空目录，输出"未找到任何标题"提示）：
+
+![空目录](assets/run-empty.png)
+
 ## 目录结构
 
 ```
 mini2-markdown-toc/
 ├── generate_toc.py   # 主脚本
 ├── README.md         # 本说明文件
+├── assets/           # 运行截图
 └── TOC.md            # 运行后自动生成的目录文件（.gitignore 中可忽略）
 ```
 
