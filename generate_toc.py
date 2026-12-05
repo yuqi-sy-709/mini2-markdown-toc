@@ -41,6 +41,8 @@ def main():
     # 构造 TOC 行
     out_lines = []
     out_lines.append("# 目录\n")
+    if not entries:
+        out_lines.append("（未找到任何标题）\n")
     for rel, level, title in entries:
         anchor = title.lower().replace(" ", "-")
         indent = "  " * (level - 1)
